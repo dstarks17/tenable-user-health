@@ -18,11 +18,18 @@ A Claude Code skill that generates user management and authentication security h
 
 ## Installation
 
-Copy the `SKILL.md` file into your Claude Code skills directory:
+### Install directly from GitHub
 
 ```bash
 mkdir -p ~/.claude/skills/tenable-user-health
-cp SKILL.md ~/.claude/skills/tenable-user-health/SKILL.md
+curl -fsSL https://raw.githubusercontent.com/dstarks17/tenable-user-health/main/SKILL.md \
+  -o ~/.claude/skills/tenable-user-health/SKILL.md
+```
+
+### Or clone the repo
+
+```bash
+git clone https://github.com/dstarks17/tenable-user-health.git ~/.claude/skills/tenable-user-health
 ```
 
 ## Usage
